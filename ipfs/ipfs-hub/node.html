@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Node · IPFS Hub</title>
+<meta name="description" content="Your real embedded IPFS node: identity, addresses and peers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📦%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="node">
+<main class="wrap pull">
+<div class="stats"><div><span id="sp">0</span>Connected peers</div><div><span id="sf">0</span>Blocks stored</div><div><span id="sb">0 B</span>Data stored</div></div>
+<section class="panel"><h2>Identity</h2>
+<dl class="kv"><dt>Peer ID</dt><dd><span class="mono" id="nid"></span> <button class="ic" id="idcopy">Copy</button></dd>
+<dt>Addresses</dt><dd id="addrs"></dd>
+<dt>Status</dt><dd><span class="dot warn" id="statusDot"></span><span id="statusText">Starting…</span></dd></dl></section>
+<section class="panel"><h2>Peers</h2><p class="sub">This is a real libp2p node. It dials the public IPFS bootstrap peers in the background, or paste another node's multiaddr below to connect to it directly.</p>
+<form id="pf" class="row"><input id="ma" placeholder="/dns4/example.com/tcp/443/wss/p2p/12D3KooW…" aria-label="Multiaddr" required><button class="btn" type="submit">Connect</button></form>
+<table><thead><tr><th>Peer</th><th>Address</th><th></th></tr></thead><tbody id="pl"></tbody></table></section>
+<section class="panel"><h2>Local repo</h2><p class="sub">Every block you add is kept in this browser's storage (IndexedDB) until you remove it from the file tree and garbage-collect.</p>
+<p><button class="btn line" id="gcBtn">Run garbage collection</button> <span id="gcResult" class="mono" style="color:var(--muted)"></span></p></section>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

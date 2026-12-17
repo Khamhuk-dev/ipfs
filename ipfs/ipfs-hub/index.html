@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview · IPFS Hub</title>
+<meta name="description" content="Type anything and watch it become a content address.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📦%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index">
+<section class="hero home"><div class="wrap">
+<div><h1>Address files by what they contain.</h1>
+<p class="lede">IPFS names data by its fingerprint, not its location. Change one character and the address changes completely. Try it on the right, then take the five-step tour.</p>
+<div class="cta"><a class="btn" href="node.html">Start the tour</a><a class="btn alt" href="examples.html">Browse examples</a></div></div>
+<div class="hasher"><label for="txt">Type anything</label>
+<textarea id="txt" spellcheck="false">Hello, IPFS</textarea>
+<div class="out mono" id="hcid" aria-live="polite"></div>
+<dl><div><dt>Version</dt><dd>CIDv1</dd></div><div><dt>Codec</dt><dd>raw</dd></div><div><dt>Hash</dt><dd>sha2-256</dd></div></dl>
+<p class="note">Computed live in your browser — the same algorithm the real embedded node on the next pages uses. <button class="ic" id="hcopy" style="color:var(--teal)">Copy CID</button></p></div>
+</div></section>
+<div class="wrap">
+<div class="principles">
+<div><h3>Content addressed</h3><p>The address is a hash of the data. Same content, same address, on every machine.</p></div>
+<div><h3>Peer to peer</h3><p>Any node that has the data can serve it, so nothing depends on a single server.</p></div>
+<div><h3>Verifiable</h3><p>Because the address is the fingerprint, you can check that what you received is what you asked for.</p></div></div>
+<h2>The tour</h2>
+<ol class="tour">
+<li><a href="node.html">Node</a><span>Meet your node: its identity, its addresses and its peers.</span></li>
+<li><a href="files.html">Files</a><span>Drop files in, get CIDs out, and fetch them back.</span></li>
+<li><a href="add.html">Add data</a><span>Store text the way real code does and read the result.</span></li>
+<li><a href="mfs.html">MFS</a><span>Organise content into folders with the mutable file system.</span></li>
+<li><a href="examples.html">Examples</a><span>Pick one of 19 Helia examples and build your own.</span></li></ol>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

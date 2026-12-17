@@ -1,0 +1,21 @@
+{
+  "name": "ipfs-hub-build",
+  "private": true,
+  "type": "module",
+  "description": "Rebuilds js/ipfs-core.js. You do not need this to run the hub — js/ipfs-core.js is already built. Only needed if you want to change src/core.js.",
+  "scripts": {
+    "build": "esbuild src/core.js --bundle --platform=browser --format=esm --target=es2020 --outfile=../js/ipfs-core.js --minify"
+  },
+  "dependencies": {
+    "helia": "7.2.1",
+    "@helia/unixfs": "8.0.9",
+    "@helia/mfs": "8.0.9",
+    "blockstore-idb": "4.0.1",
+    "datastore-idb": "5.0.1",
+    "multiformats": "14.0.8",
+    "@multiformats/multiaddr": "13.0.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

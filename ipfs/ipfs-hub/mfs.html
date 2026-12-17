@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MFS · IPFS Hub</title>
+<meta name="description" content="Create folders and see the real, live file tree and its root CID.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📦%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="mfs">
+<main class="wrap pull"><section class="panel"><h2>File tree</h2><p class="sub">Files you add on the previous pages appear under /my_stuff/. The root CID below is a real hash of the whole tree — it changes every time anything inside changes.</p>
+<dl class="kv" style="margin-bottom:1.2rem"><dt>Root CID</dt><dd><span class="mono" id="root"></span></dd></dl>
+<div class="row" style="margin-bottom:1rem"><input id="mp" value="/my_stuff/images/" aria-label="Path"><button class="btn line" id="mk">mkdir</button><button class="btn line" id="rm">rm</button></div>
+<pre class="tree" id="tree"></pre></section></main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

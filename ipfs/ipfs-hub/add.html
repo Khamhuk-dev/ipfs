@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add data · IPFS Hub</title>
+<meta name="description" content="Add text to a real embedded IPFS node and see the call and result.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📦%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="add">
+<main class="wrap pull"><section class="panel"><h2>Add a file</h2><p class="sub">Name it, write some content, and the output shows what ipfs.add returns.</p>
+<form id="af"><label for="an">Name</label><input id="an" placeholder="file.txt" required><label for="ac">Content</label><input id="ac" placeholder="Hello world" required>
+<p style="margin-top:1.2rem"><button class="btn dark" type="submit">Add file</button></p></form></section>
+<section class="panel"><h2>Output</h2><div class="win"><div class="hd"><i></i><i></i><i></i></div><div id="term" aria-live="polite"></div></div></section></main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
